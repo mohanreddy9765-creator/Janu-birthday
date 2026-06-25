@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday AKKA ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div id="stars"></div>
+
+    <div id="loading">
+        <h1>✨ Preparing Surprise ✨</h1>
+        <div class="loader"></div>
+    </div>
+
+    <div id="login">
+        <h1>🔒 Birthday Surprise</h1>
+        <p>Enter Secret Code</p>
+
+        <input id="pass" type="text" placeholder="Enter Secret Code">
+        <button onclick="unlock()">Unlock</button>
+    </div>
+
+    <div id="app">
+
+        <h1 class="rainbow">
+            🎂 Happy Birthday AKKA ❤️
+        </h1>
+
+        <p>Tap everything you see...</p>
+
+        <div class="item gift" onclick="gift()">🎁</div>
+        <div class="item balloon" onclick="balloon()">🎈</div>
+        <div class="item heart" onclick="heart()">❤️</div>
+        <div class="item star" onclick="star()">⭐</div>
+        <div class="item camera" onclick="camera()">📸</div>
+        <div class="item letter" onclick="letter()">💌</div>
+        <div class="item teddy" onclick="teddy()">🐻</div>
+
+        <div id="popup"></div>
+
+    </div>
+
+    <audio id="song">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

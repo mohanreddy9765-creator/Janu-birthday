@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(180deg, #091540, #000);
+    color: white;
+}
+
+#loading,
+#login,
+#popup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#loading,
+#login {
+    height: 100vh;
+}
+
+#login {
+    display: none;
+}
+
+.loader {
+    width: 90px;
+    height: 90px;
+    border: 10px solid white;
+    border-top: 10px solid pink;
+    border-radius: 50%;
+    animation: spin 1s infinite linear;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+input,
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    margin: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#app {
+    display: none;
+    height: 100vh;
+    position: relative;
+    text-align: center;
+}
+
+#app h1 {
+    padding-top: 50px;
+}
+
+#app p {
+    margin-top: 15px;
+}
+
+.item {
+    position: absolute;
+    font-size: 65px;
+    cursor: pointer;
+    animation: float 3s infinite alternate;
+}
+
+.gift {
+    left: 15%;
+    top: 25%;
+}
+
+.balloon {
+    right: 15%;
+    top: 20%;
+}
+
+.heart {
+    left: 20%;
+    top: 50%;
+}
+
+.star {
+    right: 20%;
+    top: 50%;
+}
+
+.camera {
+    left: 40%;
+    bottom: 20%;
+}
+
+.letter {
+    left: 10%;
+    bottom: 10%;
+}
+
+.teddy {
+    right: 10%;
+    bottom: 10%;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+#popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .9);
+    text-align: center;
+    padding: 30px;
+    z-index: 999;
+}
+
+.popup-img {
+    width: 280px;
+    max-width: 90%;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px pink;
+}
+
+#stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.starParticle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+    50% {
+        opacity: .2;
+        transform: scale(.5);
+    }
+}
+
+.rainbow {
+    background: linear-gradient(90deg,
+            red,
+            orange,
+            yellow,
+            green,
+            blue,
+            violet);
+
+    background-size: 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbow 5s infinite linear;
+}
+
+@keyframes rainbow {
+    100% {
+        background-position: 400%;
+    }
+}
